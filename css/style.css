@@ -1,0 +1,522 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700;600&display=swap');
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #fff;
+}
+
+/*Mesh blur bg*/
+.mesh-bg {
+    position: absolute;
+    top: 50px;
+    inset: 0;
+    justify-content: center;
+    display: inline-flex;
+    flex-direction: row;
+}
+
+.justify-center {
+    justify-content: center;
+}
+
+.bg-shape1 {
+    width: 400px;
+    height: 400px;
+    border-radius: 9999px;
+    position: relative;
+    animation: one 10s infinite;
+}
+
+.bg-shape2 {
+    width: 300px;
+    height: 300px;
+    border-radius: 9999px;
+    position: relative;
+    animation: two 10s infinite;
+}
+
+@keyframes one {
+    0%{left: 0px; top: 0px;}
+    25%{left: -100px; top: 70px;}
+    50%{left: 20px; top: 150px;}
+    75%{left: 50px; top: 100px;}
+    100%{left: 0px; top: 0px;}
+}
+
+@keyframes two {
+    0%{left: 0px; top: 0px;}
+    25%{left: 50px; top: 10px;}
+    50%{left: 100px; top: 50px;}
+    75%{left: 50px; top: 100px;}
+    100%{left: 0px; top: 0px;}
+}
+
+.opacity-50 {
+    opacity: .5;
+}
+
+.bg-blur {
+    filter: blur(90px);
+}
+
+.bg-blue {
+    background-color: #1b6dc1;
+}
+
+.bg-yellow {
+    background-color: #f9dd00;
+}
+
+.bg-oren {
+    background-color: #fcaa00;
+}
+        
+/* Animasi mengambang untuk card */
+.floating-card {
+    animation: float 6s ease-in-out infinite;
+}
+
+@keyframes float {
+    0% {
+        transform: translateY(0px);
+    }
+
+    50% {
+        transform: translateY(-8px);
+    }
+
+    100% {
+        transform: translateY(0px);
+    }
+}
+
+/* Animasi Navigasi */
+.nav-link {
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+.nav-link::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: -4px;
+    left: 0;
+    background-color: #F9DD00;
+    transition: width 0.3s ease;
+}
+
+.nav-link:hover::after {
+    width: 100%;
+}
+
+/* Hover efek untuk Card */
+.card-hover:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1),
+        0 10px 10px -5px rgba(0, 0, 0, 0.04);
+}
+
+/* Styling Dropdown Custom */
+.dropdown-menu {
+    display: none;
+    opacity: 0;
+    transform: translateY(10px);
+    transition: all 0.3s ease-in-out;
+}
+
+.group:hover .dropdown-menu {
+    display: block;
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Timeline styling for tracking result */
+.timeline {
+    position: relative;
+    padding-left: 2rem;
+    margin-top: 1.5rem;
+}
+
+.timeline::before {
+    content: '';
+    position: absolute;
+    left: 0.5rem;
+    top: 0;
+    height: 100%;
+    width: 2px;
+    background-color: #e5e7eb;
+}
+
+.timeline-item {
+    position: relative;
+    margin-bottom: 1.5rem;
+}
+
+.timeline-item:last-child {
+    margin-bottom: 0;
+}
+
+.timeline-dot {
+    position: absolute;
+    left: -1.8rem;
+    top: 0.25rem;
+    width: 1rem;
+    height: 1rem;
+    border-radius: 50%;
+    background-color: #F9DD00;
+    border: 2px solid white;
+    box-shadow: 0 0 0 2px #F9DD00;
+}
+
+/* Hover efek untuk tabel */
+tbody tr {
+    transition: background-color 0.2s ease;
+}
+
+tbody tr:hover {
+    background-color: #f8fafc;
+}
+
+#formTambah {
+    max-width: 100% !important;
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    border: none !important;
+    box-shadow: none !important;
+    background-color: transparent !important;
+}
+
+/* Timeline styling for tracking result */
+.timeline {
+    position: relative;
+    padding-left: 2rem;
+    margin-top: 1.5rem;
+}
+
+.timeline::before {
+    content: '';
+    position: absolute;
+    left: 0.5rem;
+    top: 0;
+    height: 100%;
+    width: 2px;
+    background-color: #e5e7eb;
+}
+
+.timeline-item {
+    position: relative;
+    margin-bottom: 1.5rem;
+}
+
+.timeline-item:last-child {
+    margin-bottom: 0;
+}
+
+.timeline-dot {
+    position: absolute;
+    left: -1.8rem;
+    top: 0.25rem;
+    width: 1rem;
+    height: 1rem;
+    border-radius: 50%;
+    background-color: #F9DD00;
+    border: 2px solid white;
+    box-shadow: 0 0 0 2px #F9DD00;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #1b1b1b;
+}
+
+button:hover {
+    background-color: #d4bd00;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+/* Login */
+.login-container {
+    max-width: 400px;
+    margin: 10% auto;
+    background-color: #fff;
+    padding: 30px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    border-radius: 12px;
+    text-align: center;
+}
+
+.login-container h2 {
+    margin-bottom: 25px;
+}
+
+#loginForm button,
+.find-button {
+    background-color: #F9DD00;
+    color: #29303B;
+    font-weight: 700;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+    width: 100%;
+}
+
+#loginForm a {
+    text-align: left;
+    color: #1b6dc1;
+    text-decoration: none;
+    display: flex;
+    justify-content: flex-end;
+    font-size: 10px;
+    margin-bottom: 10%;
+}
+
+.links {
+    font-size: 10px;
+    margin-top: 15px;
+}
+
+.links a {
+    color: #1b6dc1;
+    text-decoration: none;
+}
+
+/* Dashboard */
+.menu {
+    position: relative;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    padding: .5rem 1rem;
+    background-color: #1b6dc1;
+    height: 80px;
+}
+
+.menu ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.menu a {
+    padding: 12px 20px;
+    color: #fff;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.3s;
+}
+
+.menu a:hover {
+    color: #F9DD00;
+    cursor: pointer;
+}
+
+.dropdown {
+    float: left;
+    overflow: hidden;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #f9f9f9;
+    min-width: 160px;
+    box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2);
+    z-index: 1;
+}
+
+.dropdown-content a {
+    float: none;
+    color: #1b1b1b;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+    text-align: left;
+}
+
+.dropdown-content a:hover {
+    background-color: #fff9cc;
+    color: #1b1b1b;
+}
+
+#greeting {
+    color: #1b1b1b;
+    font-weight: 600;
+    text-align: center;
+    margin: 20px auto;
+}
+
+.timeline-time {
+    display: block;
+    color: #1b6dc1;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.timeline-text {
+    background: #fffbea;
+    padding: 10px;
+    border-radius: 6px;
+    margin-top: 4px;
+    box-shadow: 0 0 3px rgba(0, 0, 0, 0.1);
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Stock */
+.container h2 {
+    margin-top: 25px;
+}
+
+.container {
+    margin: auto;
+    max-width: 75vw;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+}
+
+table th,
+table td {
+    border-bottom: 1px solid #eee;
+    padding: 12px;
+    text-align: center;
+    font-size: 15px;
+}
+
+table th {
+    background-color: #1b6dc1;
+    color: white;
+}
+
+table tr:hover {
+    background-color: #fffbea;
+}
+
+table td a {
+    color: #1b6dc1;
+    text-decoration: none;
+}
+
+table td a:hover {
+    text-decoration: underline;
+}
+
+form#formTambah {
+    max-width: 600px;
+    margin: 40px auto;
+    background: #fff;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+form#formTambah button {
+    width: 100%;
+    margin-top: 15px;
+}
+
+/* media query */
+@media (max-width: 768px) {
+    .menu ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    form#formTambah input {
+        width: 100%;
+    }
+
+    .tracking-container,
+    .login-container {
+        width: 90%;
+    }
+}
+
+/* Status warna kustom berdasarkan teks status */
+.status-dalam-perjalanan {
+    background-color: #fffbea;
+    color: #b68d00;
+    border-color: #F9DD00;
+}
+
+.status-dikirim {
+    background-color: #ecfdf5;
+    color: #16a34a;
+    border-color: #bbf7d0;
+}
+
+.status-dikemas {
+    background-color: #fffbea;
+    color: #b68d00;
+    border-color: #F9DD00;
+}
+
+.status-selesai {
+    background-color: #ecfdf5;
+    color: #16a34a;
+    border-color: #bbf7d0;
+}
+
+.status-proses {
+    background-color: #fffbea;
+    color: #b68d00;
+    border-color: #F9DD00;
+}
+
+.status-dalam-perjalanan,
+.status-dikirim,
+.status-dikemas,
+.status-selesai,
+.status-proses {
+    display: inline-block;
+    padding: .375rem .75rem;
+    border-width: 1px;
+    border-style: solid;
+    border-radius: 9999px;
+    font-size: .875rem;
+    font-weight: 600;
+}
